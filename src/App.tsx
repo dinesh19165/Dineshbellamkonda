@@ -36,7 +36,7 @@ const navigation = [
   ['About', '#about'],
   ['Expertise', '#expertise'],
   ['Projects', '#projects'],
-  ['Journey', '#journey'],
+  ['Experience', '#experience'],
   ['Contact', '#contact'],
 ] as const
 
@@ -217,30 +217,24 @@ const services = [
   { icon: Zap, title: 'Deployment & Cloud Integration', detail: 'A considered path from local build to live product.' },
 ]
 
-const journey = [
+const experience = [
   {
     index: '01',
-    title: 'Building the foundations',
-    detail: 'Developing a strong base in programming, web technologies, and the craft of building for the web.',
-    tags: ['Continuous learning', 'Problem solving'],
+    title: 'Full Stack Engineer',
+    company: 'Rabbit Soft Solutions',
+    period: 'JUL 2026 — PRESENT',
+    location: 'Nellore, Andhra Pradesh · Remote · Full-time',
+    detail: 'Building full-stack web applications with React, Java, and REST APIs across UI, backend, and deployment.',
+    tags: ['React', 'Java', 'REST APIs', 'Full-stack development', 'Deployment'],
   },
   {
     index: '02',
-    title: 'Growing into Java backend',
-    detail: 'Working with Java, Spring Boot, relational databases, API design, security, and integrations.',
-    tags: ['Java', 'Spring Boot', 'REST APIs'],
-  },
-  {
-    index: '03',
-    title: 'Bringing full stack products to life',
-    detail: 'Connecting modern frontend experiences with dependable backends and production-ready data.',
-    tags: ['React', 'TypeScript', 'MariaDB'],
-  },
-  {
-    index: '04',
-    title: 'Freelance work & production',
-    detail: 'Taking real-world ideas through implementation, client collaboration, integrations, and deployment.',
-    tags: ['Client projects', 'Deployment', 'Cloud'],
+    title: 'Senior Java Software Engineer',
+    company: 'Wealth Zone Group A1',
+    period: 'JUN 2025 — JUL 2026',
+    location: 'Hyderabad, Telangana · On-site · Full-time',
+    detail: 'Worked on enterprise Java applications and REST APIs, including API development, backend logic, and integrations.',
+    tags: ['Java', 'REST APIs', 'Backend development', 'Integrations'],
   },
 ]
 
@@ -566,7 +560,7 @@ function App() {
               <p className="about-copy">I work across the full journey: shaping responsive interfaces, building dependable Java and Spring Boot backends, connecting databases and third-party services, and getting applications ready for the real world.</p>
               <p className="about-copy">From e-commerce and live integrations to booking experiences and mobile ecosystems, I enjoy untangling complex problems and learning the next thing that helps me build better.</p>
               <div className="about-pill-row"><span><Code2 size={13} /> Product-minded</span><span><MousePointer2 size={13} /> Detail-oriented</span><span><ArrowDownRight size={13} /> Always learning</span></div>
-              <a href="#journey" className="text-link">A bit more about my journey <ArrowRight size={15} /></a>
+              <a href="#experience" className="text-link">Explore my work experience <ArrowRight size={15} /></a>
             </div>
           </Reveal>
         </section>
@@ -632,23 +626,26 @@ function App() {
           <div className="projects-bottom"><span>05 SELECTED PROJECTS</span><span>BUILT WITH CURIOSITY <Sparkles size={12} /></span></div>
         </section>
 
-        <section className="journey-section section-pad" id="journey">
+        <section className="journey-section section-pad" id="experience">
           <div className="section-topline journey-topline">
-            <SectionHeading eyebrow="THE JOURNEY SO FAR" title="Progress over" accent="pedigree." description="A snapshot of the work, learning, and problem-solving that keep me moving forward." />
-            <span className="section-side-note">NO SHORTCUTS, JUST THE WORK <ArrowDownRight size={15} /></span>
+            <SectionHeading eyebrow="WORK EXPERIENCE" title="Experience that" accent="ships." description="Professional experience across full-stack product development and enterprise Java engineering." />
+            <span className="section-side-note">FROM UI TO BACKEND <ArrowDownRight size={15} /></span>
           </div>
           <div className="journey-list">
-            {journey.map((step, index) => (
+            {experience.map((step, index) => (
               <Reveal key={step.index} delay={index * 0.07}>
                 <article className="journey-item">
                   <div className="journey-mark"><span>{step.index}</span><i /></div>
-                  <div className="journey-body"><h3>{step.title}</h3><p>{step.detail}</p><div className="journey-tags">{step.tags.map((tag) => <span key={tag}>{tag}</span>)}</div></div>
-                  <span className="journey-date">ONGOING</span>
+                  <div className="journey-body">
+                    <h3>{step.title}</h3>
+                    <p><strong>{step.company}</strong> · {step.location}<br />{step.detail}</p>
+                    <div className="journey-tags">{step.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
+                  </div>
+                  <span className="journey-date">{step.period}</span>
                 </article>
               </Reveal>
             ))}
           </div>
-          <p className="journey-note"><span>NOTE</span> Add your specific employment dates and company details here when ready.</p>
         </section>
 
         <section className="services-section section-pad" id="services">
@@ -678,13 +675,13 @@ function App() {
             <div className="resume-content">
               <span className="eyebrow"><span className="eyebrow-dot" /> THE ONE-PAGE VERSION</span>
               <h2>Good work speaks.<br /><span className="text-gradient">A resume helps it travel.</span></h2>
-              <p>Want the focused version? Add your actual PDF and it’ll be ready to download here.</p>
+              <p>Want the focused version? Download the resume PDF for a quick look.</p>
               <button className="button button-primary" onClick={handleResumeDownload}>Download resume <Download size={15} /></button>
             </div>
-            <div className="resume-file" aria-label="Resume PDF placeholder">
+            <div className="resume-file" aria-label="Resume PDF download">
               <div className="file-top"><span /><span /><span /></div>
               <div className="file-page"><span className="file-label">CURRICULUM VITAE</span><i /><i /><i /><i /><div className="file-placeholder"><Download size={18} /><span>YOUR RESUME PDF</span></div><i /></div>
-              <span className="file-extension">PDF · TO BE ADDED</span>
+              <span className="file-extension">PDF · READY TO DOWNLOAD</span>
             </div>
           </div>
         </section>

@@ -549,8 +549,6 @@
 .journey-tags { display: flex; gap: 5px; flex-wrap: wrap; }
 .journey-tags span { padding: 4px 6px; font-size: 8px; }
 .journey-date { justify-self: end; padding-top: 4px; color: var(--subtle); font: 500 8px var(--font-mono); letter-spacing: .9px; }
-.journey-note { display: flex; gap: 10px; margin: 18px 0 0 92px; color: var(--subtle); font-size: 9px; }
-.journey-note span { color: #ddb780; font: 500 8px var(--font-mono); letter-spacing: .8px; }
 
 .services-section { background: var(--page-raised); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .services-section > .section-topline, .services-grid { width: min(100%, 1200px); margin-left: auto; margin-right: auto; }
@@ -696,7 +694,6 @@
   .project-meta { font-size: 7px; }
   .project-feature-list { gap: 6px 9px; }
   .journey-item { grid-template-columns: 48px 1fr 63px; gap: 10px; }
-  .journey-note { margin-left: 58px; }
   .services-grid { grid-template-columns: 1fr; }
   .resume-card { min-height: 295px; grid-template-columns: 1.25fr .75fr; }
   .resume-content { padding: 32px 12px 32px 25px; }
@@ -737,7 +734,6 @@
   .journey-body p { font-size: 10px; }
   .journey-date { position: absolute; top: 26px; right: 0; font-size: 7px; }
   .journey-body h3 { max-width: calc(100% - 56px); }
-  .journey-note { margin-left: 42px; font-size: 8px; line-height: 1.6; }
   .service-card { grid-template-columns: 33px 1fr 16px; gap: 9px; padding: 11px; }
   .service-icon { width: 32px; height: 32px; }
   .service-card h3 { font-size: 11px; }

@@ -166,6 +166,7 @@ const projects = [
       'An online auction marketplace connecting buyers and vendors through live bidding and video experiences.',
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Spring Boot', 'MariaDB'],
     features: ['Live auctions', 'Vendor management', 'Live video integration'],
+    url: 'https://www.bidzo.auction',
     art: 'bidzo',
     preview: 'The next bid is yours.',
   },
